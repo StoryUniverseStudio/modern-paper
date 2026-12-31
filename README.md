@@ -20,6 +20,7 @@ This repository has materials only, with no models.
 |---|---|
 | **White paper** | Sheets |
 | **Page edges**, **Yellowed page edges** | The sides of a closed book or a stack |
+| **Yellow** and **Pink note paper** | Sticky notes |
 | **White**, **Red**, **Blue**, **Green**, **Yellow** and **Black card** | Covers and folders |
 
 2. Your model needs a UV map called `UVMap`, where 1 unit is 1 metre.
@@ -69,5 +70,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** added **Yellow note paper** and **Pink note paper**, for sticky notes. The other materials are the same as before
 - **1.0.1:** the script has moved to [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring). The materials are the same
 - **1.0.0:** first version

@@ -16,7 +16,7 @@ material = dst.materials[0]
 
 ## What to rely on
 
-- **Materials:** **White paper**, **Page edges**, **Yellowed page edges**, **White card**, **Red card**, **Blue card**, **Green card**, **Yellow card**, **Black card**.
+- **Materials:** **White paper**, **Page edges**, **Yellowed page edges**, **White card**, **Red card**, **Blue card**, **Green card**, **Yellow card**, **Black card**, **Yellow note paper**, **Pink note paper**.
 - **UVs:** `UVMap`, where 1 unit is 1 metre.
 - **Optional point attributes, 0 to 1:** `wear`, `cavity`, `grime`.
 

@@ -4,7 +4,7 @@
   "name": "modern-paper",
   "title": "Modern paper",
   "description": "Modern paper and card for Blender and Cycles, including the page edges of a closed book.",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/modern-paper",
@@ -17,10 +17,12 @@
       {"name": "Blue card", "kind": "material", "file": "Modern paper.blend", "attributes": ["cavity", "grime", "wear"]},
       {"name": "Green card", "kind": "material", "file": "Modern paper.blend", "attributes": ["cavity", "grime", "wear"]},
       {"name": "Page edges", "kind": "material", "file": "Modern paper.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Pink note paper", "kind": "material", "file": "Modern paper.blend", "attributes": ["cavity", "grime", "wear"]},
       {"name": "Red card", "kind": "material", "file": "Modern paper.blend", "attributes": ["cavity", "grime", "wear"]},
       {"name": "White card", "kind": "material", "file": "Modern paper.blend", "attributes": ["cavity", "grime", "wear"]},
       {"name": "White paper", "kind": "material", "file": "Modern paper.blend", "attributes": ["cavity", "grime", "wear"]},
       {"name": "Yellow card", "kind": "material", "file": "Modern paper.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Yellow note paper", "kind": "material", "file": "Modern paper.blend", "attributes": ["cavity", "grime", "wear"]},
       {"name": "Yellowed page edges", "kind": "material", "file": "Modern paper.blend", "attributes": ["cavity", "grime", "wear"]}
     ]
   }
